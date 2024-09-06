@@ -7,6 +7,7 @@
 ### 회의 후 
 ![image](https://github.com/user-attachments/assets/d45e8a53-aafb-493a-97e6-31a074bd9abe)
 
+<변경 사항>
 - 테이블명 변경 `order` -> `order_history `
 - timestamp로 타입 통일 및 `~~_datetime` → `~~_timestamp` 로 컬럼명 변경
 
@@ -34,6 +35,7 @@
 ![image](https://github.com/user-attachments/assets/66e32d2f-2eeb-455f-aa7f-284615d74f5d)
 
 
+<변경 사항>
 - `~~_timestamp` 를 `~~_at` 으로 컬럼명 변경
 
 <br/>
@@ -45,9 +47,36 @@
 
 <br/>
 
-`order` 테이블
+`order_history` 테이블
 
 - `seller`, `buyer` 컬럼 제거 -> `order_user` 컬럼 추가 
 
 <br/>
+
+## 09.06
+
+### 세션 후
+
+![금사파 ERD (2)](https://github.com/user-attachments/assets/5f113707-cdd3-44f5-a8b9-a39488da96fc)
+
+<변경 사항>
+- 서버별 DB 명시 (`auth.~~`, `resource.~~`)
+- `order_history` -> `invoice` 로 테이블명 변경
+- `item` -> `product`로 테이블명 변경
+- 주식처럼 1번에 주문에 1번의 상품이어서, `order_item` 테이블 삭제
+- 가격 변동 기록하기 위한 `product_price` 테이블 추가 
+
+<br/>
+
+`invoice` 테이블 
+- `order_user` -> `order_user_id` 로 컬럼명 및 타입 변경 (jwt에서 가져온 user_id 사용 예정)
+- `address` -> `delivery_address` 로 컬럼명 변경
+- `product`,  `quantity` 컬럼 추가 (본래 `order_item` 테이블에 있었음)
+
+<br/>
+
+`product` 테이블 
+- `purity` 컬럼 삭제
+- `code` 컬럼 추가 (상품 고유 코드)
+
 
