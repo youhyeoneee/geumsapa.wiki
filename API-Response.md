@@ -16,7 +16,7 @@
 {
     "success": false,
     "http_status": 400, 
-    "error_code": "E401002",
+    "error_code": "E400002",
     "message": "아이디는 5~10자의 영문 대소문자와 숫자만 사용할 수 있습니다."
 }
 ```
