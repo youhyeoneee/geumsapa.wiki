@@ -80,3 +80,22 @@
 - `code` 컬럼 추가 (상품 고유 코드)
 
 
+## 09.09
+
+<변경 사항>
+
+
+![금사파 ERD (6)](https://github.com/user-attachments/assets/e620c8f5-58ef-4bf8-a1d7-0d663b386a59)
+
+- 테이블명 변경 `invoice` -> `orders `
+- 테이블명 변경 `product` -> `products `
+- 테이블명 변경 `product_price` -> `product_prices`
+
+`orders` 테이블 
+- 컬럼명 변경 `product` -> `product_id` 
+
+<br/>
+
+`product_prices` 테이블
+- 컬럼명 변경 `product` -> `product_id` 
+- 컬럼명 변경 ``price_per_centigramme`
